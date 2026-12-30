@@ -35,3 +35,18 @@ Beat the closed form if you can. Solution in seven days, next problem Saturday.
 Post your solution in the comments on the Substack post, or open an issue on this repo with your derivation or code. Best approaches get featured in the solution post in seven days.
 
 Full problem post: https://twoclockslate.substack.com
+
+
+## Solution
+
+Full solution: https://twoclockslate.substack.com/p/solution-4-the-fee-cliff-silence
+
+Send five messages a clock, net +9 per clock. Participate iff √f + √F < √A; when the per-message fee rises past f = 4 the optimal rate jumps from 2 to 0 — exit is a cliff, not a glide. At f = 9 the desk's marginal rule nets −7 a clock; silence wins.
+
+![Solution figure: net profit vs message rate, optimum at 5 per clock](figure-solution.png)
+
+![Rates table: net at m = 0, 1, 2, 5, 10](table-rates.png)
+
+![Twist figure: optimal rate vs fee, cliff from 2 to 0 at f = 4](figure-solution-2.png)
+
+![Fees table: conditional rate and net as the fee rises](table-fees.png)
